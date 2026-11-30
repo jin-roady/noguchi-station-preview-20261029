@@ -45,7 +45,7 @@
 .station-staff-profile.has-photo { grid-template-columns: 140px minmax(0, 1fr); column-gap: 28px; align-items: start; }
 .station-staff-photo { grid-column: 1; grid-row: 1 / 3; display: grid; place-items: center; width: 140px; aspect-ratio: 4 / 5; overflow: hidden; border: 5px solid #fff; border-radius: 70px 70px 24px 24px; background: #edf5e5; box-shadow: 0 0 0 1px #e1ecd8; }
 .station-staff-photo-label { color: #81766c; font-size: 13px; font-weight: 400; letter-spacing: 0.03em; }
-.station-staff-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 45% center; transform: scale(1.4); transform-origin: 50% 55%; }
+.station-staff-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 45% center; filter: brightness(1.16) contrast(0.98); transform: scale(1.4); transform-origin: 50% 55%; }
 .station-staff-profile.has-photo .station-staff-identity, .station-staff-profile.has-photo .station-staff-description { grid-column: 2; }
 @media (max-width: 768px) {
   .director-message { margin-bottom: 50px; padding: 32px 20px; }
