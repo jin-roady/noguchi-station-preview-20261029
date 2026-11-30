@@ -119,10 +119,11 @@
 }
 
 /* ステーション紹介の後にスタッフの集合写真を配置 */
-.station-home .about { margin-bottom: 0; }
-.station-team-photo { width: min(100%, 760px); margin: 56px auto 0; text-align: center; }
+.station-home .about { margin-bottom: 0; padding-bottom: 64px; }
+.station-team-photo { width: 100%; margin: 56px auto 0; text-align: center; }
 .station-team-photo img { display: block; width: 100%; height: auto; border-radius: 20px; }
 @media (max-width: 767px) {
+  .station-home .about { padding-bottom: 40px; }
   .station-team-photo { margin-top: 36px; }
   .station-team-photo img { border-radius: 14px; }
 }
