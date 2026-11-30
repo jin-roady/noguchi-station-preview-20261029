@@ -143,3 +143,10 @@
   .clinic-station-banner-title { font-size: 12px; letter-spacing: 0; }
   .clinic-banner-summary { font-size: 11px; letter-spacing: 0; }
 }
+
+/* 管理者挨拶の見出しと本文を読みやすい大きさに調整 */
+.station-home .director-title { font-size: 26px; line-height: 1.5; }
+.station-home .director-text p { font-size: 16px; line-height: 1.9; }
+@media (max-width: 767px) {
+  .station-home .director-title { font-size: 23px; }
+}
