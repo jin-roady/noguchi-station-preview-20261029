@@ -150,3 +150,21 @@
 @media (max-width: 767px) {
   .station-home .director-title { font-size: 23px; }
 }
+
+/* 文章をまとまりごとに分け、狭い画面でも自然に折り返す */
+.station-home .director-text p { margin: 0; text-align: left; letter-spacing: 0.04em; overflow-wrap: break-word; }
+.station-home .director-text p + p, .station-home .about-txt p + p { margin-top: 1em; }
+.station-home .about-txt p, .station-home .station-rehab-body > p { margin-bottom: 0; }
+.station-home .about-txt p, .station-home .station-rehab-body p, .station-home .use-list-inner p, .station-home .station-update-card p { letter-spacing: 0.04em; overflow-wrap: break-word; }
+@media (max-width: 767px) {
+  .station-home .director-message { padding-left: 0; padding-right: 0; }
+}
+
+.station-rehab-word { white-space: nowrap; }
+@media (max-width: 360px) {
+  .station-rehab-heading { gap: 12px; }
+  .station-rehab-icon { flex-basis: 56px; }
+  .station-rehab-icon img { width: 56px; }
+  .station-rehab-heading .station-staff-role { font-size: 13px; letter-spacing: 0; }
+  .station-rehab-heading .station-update-heading { font-size: 18px; letter-spacing: 0; }
+}
