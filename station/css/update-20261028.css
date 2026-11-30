@@ -17,6 +17,7 @@
 .clinic-station-banner-copy { display: grid; gap: 10px; line-height: 1.7; }
 .clinic-station-banner-title { font-size: 24px; font-weight: 600; color: #5d5445; }
 .clinic-station-banner-more { color: #756b60; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+.clinic-banner-mobile, .clinic-banner-arrow { display: none; }
 .clinic-station-banner-link:hover { background: #fff8ed; }
 .clinic-station-banner-link:focus-visible, .station-update-link:focus-visible { outline: 3px solid #8d7c64; outline-offset: 5px; }
 @media (max-width: 767px) {
@@ -25,11 +26,16 @@
   .station-update-card { padding: 22px 18px; font-size: 16px; }
   .station-update-heading { font-size: 21px; }
   .station-rehab { padding: 36px 0; font-size: 16px; }
-  .clinic-station-banner { margin: 24px 0; }
-  .clinic-station-banner-link { flex-direction: column; gap: 16px; padding: 22px 18px; }
-  .clinic-station-banner-link img { width: 100%; max-width: 300px; }
-  .clinic-station-banner-title { font-size: 20px; }
-  .clinic-station-banner-copy { font-size: 16px; }
+  .top-bg > .mv { margin-bottom: 16px; }
+  .clinic-station-banner { margin: 16px 0 24px; }
+  .clinic-station-banner-link { flex-direction: row; gap: 12px; padding: 12px; align-items: center; }
+  .clinic-station-banner-link img { flex: 0 0 60px; width: 60px; height: 60px; max-width: none; object-fit: cover; object-position: 100% center; border-radius: 10px; }
+  .clinic-station-banner-copy { flex: 1; min-width: 0; gap: 3px; line-height: 1.5; }
+  .clinic-station-banner-title { font-size: 14px; line-height: 1.5; }
+  .clinic-banner-desktop, .clinic-station-banner-more { display: none; }
+  .clinic-banner-mobile { display: inline; }
+  .clinic-banner-summary { font-size: 12px; color: #756b60; }
+  .clinic-banner-arrow { display: block; flex: 0 0 auto; font-size: 26px; line-height: 1; color: #a28d77; }
 }
 
 /* 訪問リハビリ案内内の担当スタッフ紹介 */
@@ -131,4 +137,9 @@
 /* 中間幅では固定電話ボタンの下に本文が隠れないよう余白を確保 */
 @media (min-width: 768px) and (max-width: 1359px) {
   .station-home main .inner { padding-right: 104px; }
+}
+
+@media (max-width: 360px) {
+  .clinic-station-banner-title { font-size: 12px; letter-spacing: 0; }
+  .clinic-banner-summary { font-size: 11px; letter-spacing: 0; }
 }
