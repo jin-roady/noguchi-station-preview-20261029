@@ -127,3 +127,8 @@
   .station-team-photo { margin-top: 36px; }
   .station-team-photo img { border-radius: 14px; }
 }
+
+/* 中間幅では固定電話ボタンの下に本文が隠れないよう余白を確保 */
+@media (min-width: 768px) and (max-width: 1359px) {
+  .station-home main .inner { padding-right: 104px; }
+}
