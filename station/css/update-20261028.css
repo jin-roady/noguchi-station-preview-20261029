@@ -152,6 +152,7 @@
 }
 
 /* 文章をまとまりごとに分け、狭い画面でも自然に折り返す */
+.station-home .about-list li .about-txt { flex-direction: column; align-items: stretch; justify-content: center; }
 .station-home .director-text p { margin: 0; text-align: left; letter-spacing: 0.04em; overflow-wrap: break-word; }
 .station-home .director-text p + p, .station-home .about-txt p + p { margin-top: 1em; }
 .station-home .about-txt p, .station-home .station-rehab-body > p { margin-bottom: 0; }
