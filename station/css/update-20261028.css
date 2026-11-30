@@ -39,20 +39,20 @@
 .station-staff-title { margin-bottom: 28px; color: #5d5445; font-family: "Zen Maru Gothic", sans-serif; font-size: 20px; font-weight: 500; line-height: 1.6; }
 .station-staff-profile { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
 .station-staff-identity .station-staff-role { margin-bottom: 4px; font-size: 14px; font-weight: 400; }
-.station-staff-name { color: #5d5445; font-family: "Zen Maru Gothic", sans-serif; font-size: 26px; font-weight: 500; line-height: 1.6; }
+.station-staff-name { color: #5d5445; font-family: "Zen Maru Gothic", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.6; }
 .station-staff-description { max-width: 42em; color: #555; font-size: 17px; font-weight: 400; line-height: 1.9; overflow-wrap: anywhere; }
 /* 小窓のようなアーチ形の写真枠。スマートフォンでは紹介文を全幅にする */
 .station-staff-profile.has-photo { grid-template-columns: 140px minmax(0, 1fr); column-gap: 28px; align-items: start; }
 .station-staff-photo { grid-column: 1; grid-row: 1 / 3; display: grid; place-items: center; width: 140px; aspect-ratio: 4 / 5; overflow: hidden; border: 5px solid #fff; border-radius: 70px 70px 24px 24px; background: #edf5e5; box-shadow: 0 0 0 1px #e1ecd8; }
 .station-staff-photo-label { color: #81766c; font-size: 13px; font-weight: 400; letter-spacing: 0.03em; }
-.station-staff-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.station-staff-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 45% center; transform: scale(1.4); transform-origin: 50% 55%; }
 .station-staff-profile.has-photo .station-staff-identity, .station-staff-profile.has-photo .station-staff-description { grid-column: 2; }
 @media (max-width: 768px) {
   .director-message { margin-bottom: 50px; padding: 32px 20px; }
   .director-message .director-content { align-items: center; }
   .station-staff { margin: 24px 0 0; padding-top: 24px; scroll-margin-top: 90px; }
   .station-staff-title { margin-bottom: 22px; font-size: 18px; }
-  .station-staff-name { font-size: 24px; }
+  .station-staff-name { font-size: 18px; }
   .station-staff-description { font-size: 16px; }
   .station-staff-profile.has-photo { grid-template-columns: 140px minmax(0, 1fr); column-gap: 20px; align-items: center; }
   .station-staff-photo { grid-row: 1; }
